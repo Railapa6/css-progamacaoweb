@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Krona+One&family=Montserrat:ital,wght@0,600;1,600&display=swap');
+
+h1 {
+    background-color: black;
+    color: white;
+    padding: 12px;
+    margin-left: 300px;
+    margin-right: 300px;
+    border-radius: 30px;
+    text-align: center;
+    font-family: "Anton", sans-serif;
+    letter-spacing: 3px;
+    font-weight: 100;                               
+ 
+}
+
+.test {
+    /* text-decoration: underline;
+    text-decoration-style: wavy; */
+    text-indent: 40px;
+    letter-spacing: 2px;
+    line-height: 1.5;
+    word-spacing: 5px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+.testep {
+    font-weight: bold;
+    text-indent: 40px;
+    line-height: 30px;
+    font-size: 20px;
+}
+
+.exemplo-back{
+    height: 300px;
+    background: url(../img/cidade.jpg) center no-repeat;
+    background-size: cover;
+    margin: 50px 0;
+  
+}
+
+.link {
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    padding: 10px;
+    border-radius: 30px;
+    
+    
+}
+
+
+ .link:hover{
+    background-color: rgb(44, 44, 44);
+}
+
+.botao1 {
+    background: green;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    border: 2px solid black;
+    border-radius: 15px;
+}
+
+.botao1:hover{
+    background-color: rgb(89, 179, 0);
+    border: 2px solid rgb(82, 82, 82);
+    padding: 12px;
+}
+
+.botao2{
+    text-decoration: none;
+    color: blue;
+    border: 5px double blue;
+    padding: 10px;
+}
+
+.botao2:hover{
+    text-decoration: underline;
+    background: blue;
+    padding: 8px;
+    color: white;
+}
+
+.botao3{
+    color: black;
+    text-decoration: none;
+}
+
+.botao3:hover{
+    border-bottom: 5px solid red;
+}
+
+.botao4{
+    text-decoration: none;
+    color: blue;
+    font-size: 18px;
+}
+
+.botao4:hover{
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.botao5{
+    cursor: wait;
+}
